@@ -1,4 +1,4 @@
-const API_KEY = "8e09a34ddaa8c36aa820cb53d0e0343a";
+const API_KEY = import.meta.env.API_KEY;
 const BASE_URL = "https://api.themoviedb.org/3";
 
 export const getPopularMovies = async () => {
