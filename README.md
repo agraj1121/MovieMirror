@@ -1,16 +1,86 @@
-# React + Vite
+# MovieMirror
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple movie browsing application built with React. This was my first React project, created by following a React tutorial while learning the fundamentals of modern frontend development.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Browse popular movies
+* Search for movies by title
+* Add movies to favourites
+* Remove movies from favourites
+* Responsive and clean user interface
+* State management using React Context API
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* JavaScript (ES6+)
+* Vite
+* CSS
+* Context API
 
-## Expanding the ESLint configuration
+## What I Learned
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+While building this project, I learned about:
+
+* Creating and organizing React components
+* JSX syntax
+* Props and state
+* React Hooks (`useState`, `useEffect`, and `useContext`)
+* Context API for global state management
+* Conditional rendering
+* Rendering lists with `map()`
+* Working with APIs
+* Basic project structure in React
+* Using Vite as a development tool
+* Version control with Git and GitHub
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/your-username/movie-app.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd movie-app
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in the terminal to view the application.
+
+## Acknowledgements
+
+This project was built while following the React tutorial by Tech With Tim:
+
+https://www.youtube.com/watch?v=G6D9cBaLViA
+
+The tutorial provided the foundation for the project, and I used it as a learning resource to understand React fundamentals.
+
+## Future Improvements
+
+* Pagination
+* Movie details page
+* User authentication
+* Persistent favourites using local storage or a backend
+* Improved UI and animations
+* Better error handling
+* Loading skeletons
+
+## Author
+
+*Agraj Shukla*
